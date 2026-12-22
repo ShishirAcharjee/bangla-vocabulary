@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>বাংলার ফল, গাছ ও খাবার | Bangla and English picture vocabulary</title>
+<meta name="description" content="A picture chart of the common fruits, plants and dishes of Bangladesh, with Bangla and English names and pronunciation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffc91f'/><circle cx='16' cy='18' r='9' fill='%23c4122f'/><path d='M16 10c1-4 4-6 8-6-1 4-4 6-8 6z' fill='%230b7a3e'/></svg>">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#chart">Skip to the words</a>
+
+<header class="banner">
+  <div class="banner-text">
+    <h1 lang="bn">বাংলার ফল, গাছ ও&nbsp;খাবার</h1>
+    <p class="sub">Fruits, plants and dishes of Bangladesh in Bangla and English. Press a speaker to hear a word, or a picture to see it larger.</p>
+  </div>
+  <div class="feature" id="feature"></div>
+</header>
+
+<nav class="bar" aria-label="Choose words">
+  <div class="tabs" id="tabs"></div>
+  <div class="tools">
+    <label class="search"><span class="vh">Search words</span>
+      <input id="q" type="search" placeholder="Search: আম, mango, am" autocomplete="off"></label>
+    <button type="button" class="btn" id="quizBtn">Start quiz</button>
+  </div>
+</nav>
+
+<main id="chart" tabindex="-1"></main>
+<section id="quiz" hidden aria-label="Quiz"></section>
+
+<footer>
+  <div>
+    <h2>How to read the pronunciation</h2>
+    <p>Under each Bangla word is its sound in English letters, split into syllables. Vowels with a wave, such as <b>ã</b> and <b>ẽ</b>, are said through the nose. <b>kh</b>, <b>gh</b>, <b>chh</b>, <b>jh</b>, <b>th</b>, <b>dh</b> and <b>bh</b> are said with a puff of air. <b>o</b> is short, as in “pot”.</p>
+    <p lang="bn">প্রতিটি ইংরেজি শব্দের নিচে বাংলা অক্ষরে তার উচ্চারণ লেখা আছে।</p>
+  </div>
+  <div>
+    <h2>Photos</h2>
+    <p>Photos come from Wikimedia Commons and belong to their photographers. Open any picture to see who took it and its licence.</p>
+    <button type="button" class="btn" id="printBtn">Print this chart</button>
+  </div>
+</footer>
+
+<dialog id="card" aria-labelledby="cardTitle"></dialog>
+<div id="toast" popover="manual" role="status" aria-live="polite"></div>
+
+<script src="js/words.js"></script>
+<script src="images/local.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
